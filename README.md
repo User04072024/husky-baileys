@@ -3,7 +3,7 @@
 [![Logo](https://files.catbox.moe/c5s9g0.jpg)](https://github.com/User04072024/husky-baileys)
 
 <p align="center">
-   Husky Baileys: A lightweight, dependency-minimal Baileys v7 fork for Husky-Bot with group wallpaper & bubble color theme customization, newsletter media upload fixes, interactive messages, albums, and extended message type support.
+   Husky Baileys: A lightweight, dependency-minimal Baileys v7 fork with group wallpaper & bubble color theme customization, newsletter media upload fixes, interactive messages, albums, and extended message type support.
    <br><br>
    <a href="https://github.com/User04072024/husky-baileys">
       <img src="https://img.shields.io/github/v/tag/User04072024/husky-baileys?style=for-the-badge&logo=github"/>
@@ -106,7 +106,6 @@
    - [🛒 Business Management](#-business-management)
    - [🔐 Privacy Management](#-privacy-management)
    - [📡 Events](#-events)
-- [🚀 Try the Bot](#-try-the-bot)
 - [📦 Fork Base](#-fork-base)
 - [📣 Credits](#-credits)
 
@@ -481,7 +480,7 @@ sock.sendMessage(jid, {
 const vcard = 'BEGIN:VCARD\n'
             + 'VERSION:3.0\n'
             + 'FN:Husky\n'
-            + 'ORG:Husky-Bot;\n'
+            + 'ORG:Husky;\n'
             + 'TEL;type=CELL;type=VOICE;waid=628123456789:+62 8123 4567 89\n'
             + 'END:VCARD'
 
@@ -1490,7 +1489,7 @@ console.log('🏷️ Got user ID', ':', ids)
 
 ```javascript
 const phoneNumber = '6281111111111'
-const customPairingCode = 'HUSKYBOT'
+const customPairingCode = 'HUSKYWA'
 
 await sock.requestPairingCode(phoneNumber, customPairingCode)
 
@@ -2054,12 +2053,6 @@ sock.ev.on('newsletter-participants.update', (update) => {})
 sock.ev.on('newsletter-settings.update', (update) => {})
 sock.ev.on('settings.update', (update) => {})
 ```
-
-### 🚀 Try the Bot
-
-WhatsApp Bot Built with `@husky/baileys`.
-
-👉🏻 [Husky-Bot](https://github.com/User04072024/Husky-Bot)
 
 ### 📦 Fork Base
 
