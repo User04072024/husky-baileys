@@ -1,7 +1,7 @@
 {
-   "name": "@itsliaaa/baileys",
+   "name": "@husky/baileys",
    "version": "0.1.0",
-   "description": "A lightweight, dependency-minimal Baileys v7 fork with newsletter media upload fixes, interactive messages, albums, and extended message type support.",
+   "description": "Husky Baileys: WhatsApp Web API for the Husky bot, with group wallpaper and chat theme support.",
    "main": "lib/index.js",
    "types": "lib/index.d.ts",
    "type": "module",
@@ -13,7 +13,7 @@
    },
    "repository": {
       "type": "git",
-      "url": "git+https://github.com/itsliaaa/baileys.git"
+      "url": "git+https://github.com/User04072024/husky-baileys.git"
    },
    "files": [
       "lib/**/*",
@@ -32,8 +32,8 @@
       "whatsapp-bot",
       "whatsapp-web"
    ],
-   "homepage": "https://github.com/itsliaaa/baileys#readme",
-   "author": "Lia Wynn",
+   "homepage": "https://github.com/User04072024/husky-baileys#readme",
+   "author": "Husky",
    "license": "MIT",
    "dependencies": {
       "@itsliaaa/starforge": "0.0.0-alpha.13",
