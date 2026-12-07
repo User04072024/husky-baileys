@@ -14,4 +14,4 @@ Funciones: setGroupWallpaper(sock, jid, buffer, { scope: 'everyone', dimLevel: 0
 
 ## Creditos y licencia
 
-Basado en @itsliaaa/baileys y Baileys (WhiskeySockets). Licencia MIT, ver LICENSE.
+Basado en @husky/baileys y Baileys (WhiskeySockets). Licencia MIT, ver LICENSE.
